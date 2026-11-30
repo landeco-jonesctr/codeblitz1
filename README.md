@@ -50,6 +50,14 @@ We'll all complete the work, but let's still work in groups so that you have a g
 | Saplings  | Room 2    | Khanh    | Tanner   | Carly       | ~~Nathan~~   |
 | Rhizomes  | Room 3    | Nicole   | Morne    |  Leah    | Lain      |
 
+## Slides
+
+This slide deck is an introduction to Git and GitHub, created by [Khanh Ton](https://landeco-jonesctr.github.io/codeblitz1/khanh.html). It covers what Git and GitHub are, setting up your account, cloning the repo in RStudio, and the branch, commit, and pull request workflow we use today.
+
+[![Intro to Git & GitHub slide deck](img/slides-deck.png)](slides/github_intro.pdf)
+
+*[Download the slides: Intro to Git & GitHub (PDF)](slides/github_intro.pdf)*
+
 ## Instructions Part 1:
 
 For this code blitz, we'll each contribute portions of a lab website that features our favorite field sites. But you can also do you favorite vacation, hiking spot, etc. By the end of the blitz, you will
