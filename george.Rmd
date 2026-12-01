@@ -1,0 +1,31 @@
+# George
+## Biography
+
+My name is George Thomson, and I am a seasonal technician in the Landscape Ecology lab. I was born and raised in New Jersey, where I developed a passion for nature in a human-dominated landscape. I have a range of interests and experience in the field of ecology, from studying trees in old growth forests to monitoring nesting shorebirds on coastal barrier islands. In my free time I enjoy running, hiking, and photography.
+
+## Favorite field site
+
+My favorite field site is Hutcheson Memorial Forest - a rare old growth forest in central New Jersey. It is one of the last uncut forests in the northeast, and is currently operated as a research site by Rutgers University. As an undergraduate at Rutgers, I got to know the forest well: I spent a summer as a land management intern, then continued to assist with multiple projects on site as well as my own independent research. One of my first projects at HMF was to survey the forest's largest trees for the state's Heritage Tree Registry, where I found these notable trees:
+
+- A 150cm diameter Northern red oak
+- A state top-ten American beech
+- A state largest Sweet cherry
+
+## Photo gallery
+
+![](img/george_pics/hmf.jpg)
+*HMF in early fall*
+
+## Resources
+
+[Huthceson Memorial Forest Website](https://hmf.rutgers.edu/)
+
+## Map of field site
+```{r message=FALSE, warning=FALSE}
+library(leaflet)
+leaflet() %>% 
+  addTiles() %>%     
+  addMarkers(lng = -74.56349367668012, lat = 40.50083384247806, popup = "Hutcheson Memorial Forest")
+```
+
+
